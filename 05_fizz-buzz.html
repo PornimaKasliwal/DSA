@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap By SKILLHUB</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <script>
+        const fizzbuzz = (arg) => {
+            /*
+            1
+            2
+            3
+            4
+            5
+            ....
+            15fvv
+            */
+
+            for (let i = 1; i <= arg; i++) {
+                // console.log(i)
+                // if (i % 3 === 0 && i % 5 === 0) {
+                //     console.log("fizzbuzz")
+                // } else if (i % 3 === 0) {
+                //     console.log("fuzz")
+                // } else if (i % 5 === 0) {
+                //     console.log("buzz")
+                // } else {
+                //     console.log(i)
+                // }
+
+                switch (true) {
+                    case i % 3 === 0 && i % 5 === 0: console.log("fizzbuzz"); break;
+                    case i % 3 === 0: console.log("fizz"); break;
+                    case i % 5 === 0: console.log("buzz"); break;
+                    default: console.log(i); break;
+                }
+            }
+
+        }
+
+        fizzbuzz(15)
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap By SKILLHUB</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <script>
+
+        // entry controlled : for while foorloop
+        const arr = [10, 20, 30]
+        for (const item of arr) {
+            console.log(item)
+        }
+
+        for (let i = 0; i < arr.length; i++) {
+            // console.log(i)
+            console.log(arr[i])
+        }
+
+        let j = 0
+        while (j < arr.length) {
+            console.log(j, arr[j])
+            j++
+        }
+        // exit controlled : do while 
+        let k = 0
+        do {
+            console.warn("do while", k, arr)
+            k++
+        } while (k < 0)
+
+    </script>
+</body>
+
+</html>

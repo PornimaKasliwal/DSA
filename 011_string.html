@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // const str = "hello wor.ld"           // string arr sarkha kam kar to
+        const str = "hello world"           // string arr sarkha kam kar to
+        // console.log(str[0])
+        // console.log(str[1])
+
+        // console.log(str.charAt(10))             //     charAt    index number sarkha kam karto
+
+        // console.log(str.split())                     // string la split arr madhe converat karto
+        // console.log(str.split(""))
+        // console.log(str.split(" "))
+        // console.log(str.split("."))
+
+
+        // const arr = ["dell", "hp"]         // join convert arr into string
+        // console.log(arr.join())
+        // console.log(arr.join(""))
+        // console.log(arr.join("--"))
+
+        // console.log(str.split("").reverse())
+        // console.log(str.split("").reverse().join(""))
+
+        console.clear()
+
+
+        const split = (arg, delimiter = "") => {
+            let result = [], temp = ""
+            for (let i = 0; i < arg.length; i++) {
+                if (delimiter === "") {
+                    result.push(arg[i])
+                } else {
+                    if (arg[i] === delimiter) {
+                        result.push(temp)
+                        temp = ""
+                    } else {
+                        temp += arg[i]
+                    }
+                }
+
+            }
+            if (delimiter !== "") {
+                result.push(temp)
+            }
+            return result
+        }
+
+        console.log(split("hello", ""))
+        console.log(split("hello world", " "))
+        console.log(split("he.ll.ow.or.ld", "."))
+
+        console.clear()
+
+
+
+        const join = (arg, delimiter = "") => {
+            let temp = ""
+            // for (const item of arg) {
+            //     temp += item
+            // }
+            // return temp
+
+
+            for (let i = 0; i < arg.length; i++) {
+                if (i === arg.length - 1) {
+                    temp += arg[i]
+                } else {
+                    temp += arg[i] + delimiter
+                }
+            }
+            return temp
+        }
+
+        console.log(join(["dell", "hp"], ""))
+        console.log(join(["dell", "hp"], "--"))
+
+        console.clear()
+
+
+
+        const reverse = arg => {
+            const result = []
+            for (let i = 0; i < arg.length; i++) {
+                result.unshift(arg[i])              // unshift na start la value add hoti
+            }
+            return result
+
+        }
+
+        console.clear()
+
+        const x = "hello"
+        console.log(join(reverse(split(x))))
+
+        // const a = split(x)
+        // console.log(a)
+        // const b = reverse(a)
+        // console.log(b)
+        // const c = join(b)
+        // console.log(c)
+
+
+    </script>
+</body>
+
+</html>
